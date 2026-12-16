@@ -1,0 +1,11 @@
+# Build outputs
+producer
+consumer
+*.o
+
+# Windows download metadata
+*:Zone.Identifier
+*Zone.Identifier
+
+# Editor files
+.vscode/
